@@ -22,6 +22,9 @@ pub use slice::*;
 #[cfg(feature = "small")]
 pub use small::*;
 
+#[cfg(feature = "small")]
+pub use hipstr;
+
 #[macro_export]
 macro_rules! format_java {
     ($($arg:tt)*) => {

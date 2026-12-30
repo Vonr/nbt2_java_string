@@ -1,0 +1,21 @@
+[package]
+name = "nbt2_java_string"
+version = "0.0.1"
+edition = "2024"
+license = "MIT"
+description = "Fork of valence's java_string crate for use in nbt2"
+readme = "README.md"
+repository = "https://github.com/Vonr/nbt2_java_string"
+keywords = ["java", "string", "utf16"]
+include = ["src/**/*", "README.md"]
+
+[dependencies]
+hipstr = { version = "0.10", default-features = false, features = ["bytes", "hip", "std"], optional = true }
+serde = { version = "1.0.200", optional = true }
+arbitrary = { version = "1", optional = true }
+
+[features]
+default = []
+serde = ["dep:serde"]
+arbitrary = ["dep:arbitrary"]
+small = ["dep:hipstr"]

@@ -1,6 +1,6 @@
 [package]
 name = "nbt2_java_string"
-version = "0.0.1"
+version = "0.0.2"
 edition = "2024"
 license = "MIT"
 description = "Fork of valence's java_string crate for use in nbt2"
